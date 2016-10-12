@@ -6,7 +6,7 @@
 * Kumar Rohit Malhotra
 * Pranav Goswami
 
-**Abstract**
+**Abstract:**
 The classification of different tumor types is of great importance in cancer diagnosis and drug discovery. Cancer classification using gene expression data is known to contain the keys for addressing the fundamental problems relating to cancer diagnosis and drug discovery. As of today, there are many classification algorithms available for this purpose. 
 
 In this project, we study and compare the performance of three methods of bi-clustering for gene classification. We implement these algorithms on the gene expression data and then measure their performance on the basis of their accuracy and running time.
