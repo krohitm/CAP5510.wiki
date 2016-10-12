@@ -22,7 +22,7 @@ In this project, we study and compare the performance of three methods of bi-clu
 
 
 **Workload distribution**:
-* Each project member will implement a different algorithm, and review the performance of the algorithm. The benchmarking of the algorithms among each other shall be done by discussing with each other. Preparation of report will be distributed equally among the team members.
+* Each project member will implement a different algorithm, and review the performance of the algorithm. The benchmarking of the algorithms among each other shall be done by discussing with each other. Preparation of the report and other responsibilities will be distributed equally among the team members.
 
 
 **References:**
